@@ -1,0 +1,136 @@
+[
+  {
+    "id": "1767900527067-a80b68a73b409",
+    "when": "2026-01-08T19:28:47.067Z",
+    "channelName": "Farid Channel",
+    "chatId": "2566765549",
+    "type": "trade",
+    "rawText": "🔔 5x Challenge Trade Opened\n\nSymbol: XSP\nStrategy: Call Spread\nDetails: XSP 691/692 Call Spread\nExpiration: Jan 8, 2026\nEntry Price: $1.40\nQuantity: 20\n\nInstructions:\nSTO 20 XSP 692 C\nBTO 20 XSP 691 C",
+    "editedText": "🔔 5x Challenge Trade Opened\n\nSymbol: XSP\nStrategy: Call Spread\nDetails: XSP 691/692 Call Spread\nExpiration: Jan 8, 2026\nEntry Price: $1.40\nQuantity: 20\n\nInstructions:\nSTO 20 XSP 692 C\nBTO 20 XSP 691 C",
+    "editedAt": "2026-01-08T19:29:04.800Z",
+    "parsedAt": "2026-01-08T19:29:06.477Z",
+    "trade": {
+      "symbol": "XSP",
+      "strategy": "Call Spread",
+      "expiration": "Jan 8, 2026",
+      "entryPrice": 1.4,
+      "quantity": 20,
+      "detailsRaw": "XSP 691/692 Call Spread",
+      "legs": [
+        {
+          "action": "STO",
+          "qty": 20,
+          "symbol": "XSP",
+          "strike": 692,
+          "right": "C"
+        },
+        {
+          "action": "BTO",
+          "qty": 20,
+          "symbol": "XSP",
+          "strike": 691,
+          "right": "C"
+        }
+      ]
+    },
+    "ticketText": "XSP — Call Spread\nExpiration: Jan 8, 2026\nQty: 20\nEntry Price: 1.4\nDetails: XSP 691/692 Call Spread\nLegs:\nSTO 20 XSP 692 C\nBTO 20 XSP 691 C\nSource: Farid Channel"
+  },
+  {
+    "id": "1767900406073-9a0723d3a1a6a",
+    "when": "2026-01-08T19:26:46.073Z",
+    "channelName": "Farid Channel",
+    "chatId": "2566765549",
+    "type": "trade",
+    "rawText": "❌ 5x Challenge Trade Closed\n\nSymbol: XSP\nStrategy: Iron Condor/Butterfly\nDetails: XSP 693/694/697/698 Iron Condor/Butterfly\nEntry: $0.36\nExit: $1.00\nP&L: $-68.49\n\nInstructions:\nSTC 1 XSP 693 P\nSTC 1 XSP 698 C\nBTC 1 XSP 694 P\nBTC 1 XSP 697 C",
+    "editedText": null,
+    "editedAt": null,
+    "parsedAt": "2026-01-08T19:26:46.073Z",
+    "trade": {
+      "symbol": "XSP",
+      "strategy": "Iron Condor/Butterfly",
+      "expiration": null,
+      "entryPrice": null,
+      "quantity": null,
+      "detailsRaw": "XSP 693/694/697/698 Iron Condor/Butterfly",
+      "legs": []
+    },
+    "ticketText": "XSP — Iron Condor/Butterfly\nExpiration: (unknown expiry)\nQty: (unknown qty)\nDetails: XSP 693/694/697/698 Iron Condor/Butterfly\nLegs:\n(no legs parsed)\nSource: Farid Channel"
+  },
+  {
+    "id": "1767818608157-a4c62a2ea5cba",
+    "when": "2026-01-07T20:43:28.157Z",
+    "channelName": "Farid Channel",
+    "chatId": "2566765549",
+    "type": "trade",
+    "rawText": "🔔 5x Challenge Trade Opened\n\nSymbol: XSP\nStrategy: Long C Butterfly\nDetails: XSP 260106 690/693/696 C Butterfly\nExpiration: Jan 6, 2026\nEntry Price: $1.71\nQuantity: 10\n\nInstructions:\nBTO 10 XSP 690 C\nSTO 20 XSP 693 C\nBTO 10 XSP 696 C\n\nView on OptionStrat",
+    "editedText": "🔔 5x Challenge Trade Opened\n\nSymbol: XSP\nStrategy: Long C Butterfly\nDetails: XSP 260106 690/693/696 C Butterfly\nExpiration: Jan 6, 2026\nEntry Price: $1.71\nQuantity: 10\n\nInstructions:\nBTO 10 XSP 690 C\nSTO 20 XSP 693 C\nBTO 10 XSP 696 C\n\nView on OptionStrat",
+    "editedAt": "2026-01-07T20:47:04.394Z",
+    "parsedAt": "2026-01-07T20:47:06.666Z",
+    "trade": {
+      "symbol": "XSP",
+      "strategy": "Long C Butterfly",
+      "expiration": "Jan 6, 2026",
+      "entryPrice": 1.71,
+      "quantity": 10,
+      "detailsRaw": "XSP 260106 690/693/696 C Butterfly",
+      "legs": [
+        {
+          "action": "BTO",
+          "qty": 10,
+          "symbol": "XSP",
+          "strike": 690,
+          "right": "C"
+        },
+        {
+          "action": "STO",
+          "qty": 20,
+          "symbol": "XSP",
+          "strike": 693,
+          "right": "C"
+        },
+        {
+          "action": "BTO",
+          "qty": 10,
+          "symbol": "XSP",
+          "strike": 696,
+          "right": "C"
+        }
+      ]
+    },
+    "ticketText": "XSP — Long C Butterfly\nExpiration: Jan 6, 2026\nQty: 10\nEntry Price: 1.71\nDetails: XSP 260106 690/693/696 C Butterfly\nLegs:\nBTO 10 XSP 690 C\nSTO 20 XSP 693 C\nBTO 10 XSP 696 C\nSource: Farid Channel"
+  },
+  {
+    "id": "1767818493632-8e7d2fa9691a3",
+    "when": "2026-01-07T20:41:33.632Z",
+    "channelName": "Farid Channel",
+    "chatId": "2566765549",
+    "type": "trade",
+    "rawText": "❌ 5x Challenge Trade Closed\n\nSymbol: XSP\nStrategy: C Butterfly\nDetails: XSP 690/693/696 C Butterfly\nEntry: $1.71\nExit: $1.52\nP&L: $-23.70\n\nInstructions:\nBTC 2 XSP 693 C\nSTC 1 XSP 696 C\nSTC 1 XSP 690 C",
+    "editedText": null,
+    "editedAt": null,
+    "parsedAt": "2026-01-07T20:41:33.632Z",
+    "trade": {
+      "symbol": "XSP",
+      "strategy": "C Butterfly",
+      "expiration": null,
+      "entryPrice": null,
+      "quantity": null,
+      "detailsRaw": "XSP 690/693/696 C Butterfly",
+      "legs": []
+    },
+    "ticketText": "XSP — C Butterfly\nExpiration: (unknown expiry)\nQty: (unknown qty)\nDetails: XSP 690/693/696 C Butterfly\nLegs:\n(no legs parsed)\nSource: Farid Channel"
+  },
+  {
+    "id": "1767818386957-5324b3ddd2721",
+    "when": "2026-01-07T20:39:46.957Z",
+    "channelName": "Kane Shieh All Access",
+    "chatId": "2393673396",
+    "type": "raw",
+    "rawText": "Not looking good… if you can afford a day trade and care about saving $10, you might want to close the trade",
+    "editedText": null,
+    "editedAt": null,
+    "parsedAt": "2026-01-07T20:39:46.957Z",
+    "trade": null,
+    "ticketText": "Not looking good… if you can afford a day trade and care about saving $10, you might want to close the trade"
+  }
+]
